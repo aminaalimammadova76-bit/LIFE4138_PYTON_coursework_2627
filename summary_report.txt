@@ -1,0 +1,27 @@
+DESeq2 Automated Pipeline Summary Report
+=============================================
+
+[Condition Comparison: A_vs_D] Total: 6397 |Significant DEGs: 1016(Upregulated: 365 |Downregulated: 651)
+
+Statistical Summary (log2FoldChange, p-value, adjusted p-value):
+       log2FoldChange         pvalue           padj
+count     6397.000000   6.343000e+03   6.094000e+03
+mean        -0.106928   2.544620e-01   2.946386e-01
+std          1.404582   3.124570e-01   3.240703e-01
+min        -25.328550  2.885262e-210  1.758279e-206
+25%         -0.474189   2.094730e-03   6.655179e-03
+50%         -0.001087   8.994711e-02   1.493630e-01
+75%          0.416604   4.634622e-01   5.536747e-01
+max         22.002860   1.000000e+00   1.000000e+00
+[Condition Comparison: A_vs_E] Total: 6397 |Significant DEGs: 1476(Upregulated: 560 |Downregulated: 916)
+
+Statistical Summary (log2FoldChange, p-value, adjusted p-value):
+       log2FoldChange         pvalue           padj
+count     6397.000000   6.343000e+03   6.094000e+03
+mean        -0.130934   2.330977e-01   2.594718e-01
+std          1.425567   3.096337e-01   3.200505e-01
+min        -24.882900  3.845847e-219  2.343659e-215
+25%         -0.599841   3.872666e-04   1.144667e-03
+50%         -0.024994   5.233394e-02   8.282949e-02
+75%          0.491470   4.131431e-01   4.889770e-01
+max         22.732160   1.000000e+00   1.000000e+00

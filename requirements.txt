@@ -1,0 +1,8 @@
+pandas 
+numpy
+matplotlib
+seaborn
+
+# Built-in Python standard library modules(no installation required, used in the script)
+# pathlib
+# argparse
